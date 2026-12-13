@@ -1,0 +1,8 @@
+[Unit]
+Description=Run BashOps monitor every five minutes
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Unit=bashops-monitor.service
+[Install]
+WantedBy=timers.target

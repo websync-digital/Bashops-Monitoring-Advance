@@ -1,0 +1,2 @@
+# Review the installed path before adding with crontab.
+*/5 * * * * /opt/bashops/bin/monitor.sh >> /var/log/bashops/cron.log 2>&1
